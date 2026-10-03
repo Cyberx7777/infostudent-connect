@@ -17,7 +17,7 @@ export const Route = createFileRoute('/')({
   component: Index,
 });
 
-const navigation = [['inicio', 'Início'], ['projeto', 'O Projeto'], ['funcionalidades', 'Funcionalidades'], ['como-funciona', 'Como Funciona'], ['resultados', 'Resultados'], ['trajetoria', 'Trajetória'], ['equipe', 'Equipe'], ['contato', 'Contato']];
+const navigation = [['inicio', 'Início'], ['projeto', 'O Projeto'], ['funcionalidades', 'Funcionalidades'], ['como-funciona', 'Como Funciona'], ['resultados', 'Resultados'], ['trajetoria', 'Trajetória'], ['equipe', 'Equipe'], ['contato', 'Contato']] as const;
 const features = [
   { icon: QrCode, name: 'Frequência por QR Code', text: 'Registro de frequência utilizando identificação por QR Code.' },
   { icon: Utensils, name: 'Controle do almoço escolar', text: 'Registro da intenção dos estudantes em relação ao almoço escolar, auxiliando o planejamento do refeitório.' },
