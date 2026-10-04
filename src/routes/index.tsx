@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, ArrowRight, Menu, X, QrCode, Utensils, MessageSquare, UserRoundCheck, ShieldCheck, ChartNoAxesCombined, Megaphone, Layers3, Cpu, Users, GraduationCap, Check, Mail, Instagram, Phone, MapPin, Plus, ChevronDown, MoveUpRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import infoLogo from '@/assets/infostudent-logo-v2.png.asset.json';
-import schoolLogo from '@/assets/marwin-logo.png.asset.json';
+import schoolLogo from '@/assets/marwin-logo-v2.png.asset.json';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
