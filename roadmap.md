@@ -3,3 +3,4 @@
 - [x] Preservar as logos, os fatos e os campos sem dados reais.
 - [x] Verificar navegação, acessibilidade básica e telas de computador e celular.
 - [x] Substituir a logo do InfoStudent pela versão enviada (cabeçalho, seção inicial e favicon).
+- [x] Substituir a logo da EEEP Marwin pela versão enviada (seção Equipe).
