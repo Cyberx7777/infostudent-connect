@@ -136,9 +136,15 @@ h3 { font-family:var(--font-display); font-size:19px; font-weight:600; line-heig
 .pending-label { display:inline-flex; gap:7px; align-items:center; font-size:10px; color:var(--muted-foreground); white-space:nowrap; }
 .pending-label>span { width:6px; height:6px; background:var(--orange); border-radius:50%; }
 .results-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:35px; }
-.result-field { border:1px dashed var(--border); border-radius:6px; padding:22px; display:block; }
-.result-field>span { font-size:12px; font-weight:600; }
-.result-field input { display:block; width:100%; margin-top:18px; border:0; background:transparent; font-size:13px; color:var(--primary); padding:3px 0; }
+.metric-card { border:1px solid var(--border); background:var(--background); border-radius:6px; padding:22px 24px; transition:transform .2s,border-color .2s; }
+.metric-card:hover { transform:translateY(-4px); border-color:var(--primary); }
+.metric-icon { display:grid; place-items:center; width:36px; height:36px; background:var(--secondary); color:var(--primary); border-radius:5px; }
+.metric-value { display:block; font-family:var(--font-display); font-size:38px; color:var(--primary); line-height:1.1; margin-top:16px; }
+.metric-label { display:block; font-size:12px; color:var(--muted-foreground); margin-top:6px; }
+.results-extra { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); gap:16px; margin-top:16px; }
+.result-note { border:1px dashed var(--border); border-radius:6px; padding:16px 22px; display:block; }
+.result-note>span { font-size:12px; font-weight:600; }
+.result-note input { display:block; width:100%; margin-top:12px; border:0; background:transparent; font-size:13px; color:var(--primary); padding:3px 0; }
 input::placeholder,textarea::placeholder { color:var(--muted-foreground); opacity:.8; }
 .result-wide { grid-column:1/-1; }
 .field-note { font-size:10px; color:var(--muted-foreground); margin-top:15px; line-height:1.7; }
