@@ -36,7 +36,7 @@ const steps = [
 const people = ['Ana Kelly Vieira Mendes', 'Carlos Rafael Silva Soares', 'Maria Izadora Alves Gaspar', 'Rafael Levi Caetano Vasconcelos'];
 const metrics = [
   { icon: ClipboardCheck, value: '49', label: 'Avaliações realizadas' },
-  { icon: Users, value: '120', label: 'Estudantes participantes' },
+  { icon: Users, value: '12', label: 'Turmas atendidas' },
   { icon: EyeOff, value: '18', label: 'Respostas anônimas' },
   { icon: UserRoundCheck, value: '31', label: 'Respostas identificadas' },
   { icon: QrCode, value: '✓', label: 'Operação efetiva' },
