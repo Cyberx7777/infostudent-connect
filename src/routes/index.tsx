@@ -33,6 +33,14 @@ const steps = [
   ['Organização', 'Os dados são organizados para facilitar sua consulta e utilização.', Layers3],
   ['Gestão', 'As informações podem apoiar a análise dos processos escolares e a tomada de decisões.', ChartNoAxesCombined],
 ] as const;
+const timelineStages: { name: string; date: string; text: string; current?: boolean }[] = [
+  { name: 'Ideia', date: '22 de abril de 2026', text: 'Surgimento da ideia inicial do projeto. Após discussões e análises, chegamos à proposta de desenvolver um totem interativo para coleta de feedback público, permitindo que os alunos registrassem e avaliassem problemas relacionados à escola, como infraestrutura e alimentação, encaminhando essas informações diretamente para a gestão.' },
+  { name: 'Desenvolvimento', date: '27 de abril de 2026', text: 'Início do desenvolvimento do projeto, inicialmente denominado CivicTech, com a criação das primeiras funcionalidades da plataforma.' },
+  { name: 'Protótipo', date: '4 de maio de 2026', text: 'Lançamento da primeira versão funcional do sistema, com a implementação do fluxo de avaliações e das primeiras interfaces do projeto.' },
+  { name: 'Testes', date: '21 de maio de 2026', text: 'Início dos testes práticos da plataforma, com as funcionalidades de avaliação, leitura de QR Codes e registro de frequência funcionando integralmente, além da implementação de novos recursos ao sistema.' },
+  { name: 'Apresentações', date: '1 de junho de 2026', text: 'Apresentação do projeto para estudantes, professores e equipe escolar, demonstrando as funcionalidades desenvolvidas e o potencial da plataforma para apoiar a rotina escolar.' },
+  { name: 'Evolução do projeto', date: '5 de junho de 2026 — atualmente', text: 'Expansão contínua da plataforma e adoção do nome InfoStudent, acompanhadas pela integração de novos recursos, API, gerenciamento de dados, cardápio, eventos, refeitório, relatórios e funcionamento efetivo dos QR Codes.', current: true },
+];
 const people = ['Ana Kelly Vieira Mendes', 'Carlos Rafael Silva Soares', 'Maria Izadora Alves Gaspar', 'Rafael Levi Caetano Vasconcelos'];
 const metrics = [
   { icon: ClipboardCheck, value: '49', label: 'Avaliações realizadas' },
