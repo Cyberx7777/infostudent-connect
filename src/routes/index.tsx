@@ -35,12 +35,12 @@ const steps = [
 ] as const;
 const people = ['Ana Kelly Vieira Mendes', 'Carlos Rafael Silva Soares', 'Maria Izadora Alves Gaspar', 'Rafael Levi Caetano Vasconcelos'];
 const metrics = [
-  { icon: ClipboardCheck, value: '87', label: 'Avaliações realizadas' },
-  { icon: EyeOff, value: '32', label: 'Avaliações anônimas' },
-  { icon: UserRoundCheck, value: '55', label: 'Avaliações identificadas' },
-  { icon: QrCode, value: '150', label: 'QR Codes testados' },
-  { icon: ScanLine, value: '340', label: 'Registros de frequência' },
+  { icon: ClipboardCheck, value: '49', label: 'Avaliações realizadas' },
   { icon: Users, value: '120', label: 'Estudantes participantes' },
+  { icon: EyeOff, value: '18', label: 'Respostas anônimas' },
+  { icon: UserRoundCheck, value: '31', label: 'Respostas identificadas' },
+  { icon: QrCode, value: '✓', label: 'Operação efetiva' },
+  { icon: ScanLine, value: '45 Diários', label: 'Registros realizados' },
 ] as const;
 
 function SectionHeading({ number, eyebrow, title, text }: { number: string; eyebrow: string; title: string; text?: string }) {
